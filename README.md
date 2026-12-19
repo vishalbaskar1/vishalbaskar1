@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Vishal Baskar</h1>
+<h1 align="center">Hey, I'm Vishal Baskar</h1>
 
 <p align="center">
   <b>Product & Data Analytics</b> · Business Analytics & AI and Supply Chain Management student at UT Dallas
