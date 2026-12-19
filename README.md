@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/vishalbaskar"><img src="https://img.shields.io/badge/LinkedIn-vishalbaskar-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:baskarx.vishal@gmail.com"><img src="https://img.shields.io/badge/Email-baskarx.vishal%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="Vishal_Baskar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2E7D32?style=flat&logo=readthedocs&logoColor=white" alt="Resume"></a>
+  <a href="https://raw.githubusercontent.com/vishalbaskar1/vishalbaskar1/main/Vishal_Baskar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2E7D32?style=flat&logo=readthedocs&logoColor=white" alt="Resume"></a>
   <img src="https://img.shields.io/badge/Location-Dallas%2C%20TX-555555?style=flat&logo=googlemaps&logoColor=white" alt="Dallas, TX">
 </p>
 
@@ -107,6 +107,6 @@ B.S. Business Analytics and Artificial Intelligence · B.S. Supply Chain Managem
 
 - **LinkedIn:** [linkedin.com/in/vishalbaskar](https://linkedin.com/in/vishalbaskar)
 - **Email:** [baskarx.vishal@gmail.com](mailto:baskarx.vishal@gmail.com)
-- **Resume:** [Download PDF](Vishal_Baskar_Resume.pdf)
+- **Resume:** [Download PDF](https://raw.githubusercontent.com/vishalbaskar1/vishalbaskar1/main/Vishal_Baskar_Resume.pdf)
 
 <sub>Languages: English (fluent) · Hindi (proficient) · Spanish (basic)</sub>
