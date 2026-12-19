@@ -19,8 +19,6 @@ I turn data into product and business decisions. My work sits where analytics me
 
 I'm pursuing dual B.S. degrees in **Business Analytics & Artificial Intelligence** and **Supply Chain Management & Analytics** at the University of Texas at Dallas (May 2028).
 
-**Open to Summer 2027 internships** in product management, strategy, and business or data analytics.
-
 ---
 
 ## 🚀 Featured Projects
