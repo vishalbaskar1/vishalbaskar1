@@ -27,6 +27,7 @@ I'm pursuing dual B.S. degrees in **Business Analytics & Artificial Intelligence
 
 ### MarketLens: Amazon Product Opportunity Predictor
 **[Live demo](https://marketlens-vishal.vercel.app)** · **[Repository](https://github.com/vishalbaskar1/marketlens)**
+
 `Python` `Pandas` `XGBoost` `scikit-learn` `React` `Figma` `FastAPI` `Firebase`
 
 A web app that tells Amazon sellers whether a product idea is worth launching, with an opportunity score, the factors behind it, and financial forecasts.
@@ -37,6 +38,7 @@ A web app that tells Amazon sellers whether a product idea is worth launching, w
 
 ### CineStock: Inventory Risk & Reorder Dashboard
 **[Live Tableau dashboard](https://public.tableau.com/views/CineStockInventoryRiskReorderDashboard/InventoryRiskOverview)** · **[Repository](https://github.com/vishalbaskar1/film-production-demand-forecasting)**
+
 `Python` `Pandas` `scikit-learn` `SQL` `SQLite` `Tableau`
 
 Demand forecasting and inventory planning for a fictional film-equipment rental company across 75 SKUs and 4 locations.
@@ -50,12 +52,15 @@ Demand forecasting and inventory planning for a fictional film-equipment rental 
 ## 💼 Experience
 
 **Product Management Extern, BeReal** · *Remote · Jun 2026 – Aug 2026*
+
 Analyzed 1,000+ user survey responses and behavioral data points with Excel and SQL to find engagement and retention drop-off points, turning them into 5+ product recommendations. Benchmarked 8+ social platforms and wrote PRDs, user stories, acceptance criteria and KPIs for proposed features.
 
 **Laboratory Research Assistant, University of Houston, Conversation Dynamics Lab** · *Remote · Mar 2024 – May 2025*
+
 Automated statistical analysis of 10,000+ conversational observations with Python, Pandas, NumPy and regression, cutting manual data processing by an estimated 30%. Built reproducible data-cleaning pipelines and contributed findings to 10+ technical reports supporting peer-reviewed research.
 
 **iOS App Development Intern, Legacy Wealth Real Estate & Finance** · *Dallas, TX · May 2024 – Aug 2024*
+
 Built a full-stack client-tracking app with Swift, SwiftUI, Firebase and REST APIs, reducing manual workflow steps by an estimated 25%. Tested secure data-management workflows across 500+ simulated client records and delivered features in Agile, feedback-driven cycles.
 
 ---
@@ -87,6 +92,7 @@ Built a full-stack client-tracking app with Swift, SwiftUI, Firebase and REST AP
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 **Analytics:** statistical analysis · regression · demand forecasting · inventory analytics · product analytics · KPI reporting · business intelligence
+
 **Product:** PRDs · user stories & acceptance criteria · competitive analysis · user research · success metrics
 
 ---
@@ -94,6 +100,7 @@ Built a full-stack client-tracking app with Swift, SwiftUI, Firebase and REST AP
 ## 🎓 Education
 
 **University of Texas at Dallas** · Richardson, TX
+
 B.S. Business Analytics and Artificial Intelligence · B.S. Supply Chain Management and Analytics · *Expected May 2028*
 
 ---
