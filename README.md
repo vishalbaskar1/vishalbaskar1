@@ -26,7 +26,7 @@ I'm pursuing dual B.S. degrees in **Business Analytics & Artificial Intelligence
 ## 🚀 Featured Projects
 
 ### MarketLens: Amazon Product Opportunity Predictor
-**[Live demo](https://marketlens-vishal.vercel.app)** · **[Repository](https://github.com/vishalbaskar1/marketlens)**
+**[Live demo](https://marketlens-vishal.vercel.app)** · **[Demo video](https://youtu.be/Pd5Fhnlqp78)** · **[Repository](https://github.com/vishalbaskar1/marketlens)**
 
 `Python` `Pandas` `XGBoost` `scikit-learn` `React` `Figma` `FastAPI` `Firebase`
 
